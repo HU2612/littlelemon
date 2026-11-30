@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Little Lemon - About</title>
+    
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; color: #333; background-color: #fafafa; }
+        header { background-color: #495E57; color: #F4CE14; padding: 1.5rem 2rem; text-align: center; }
+        nav { background-color: #333; padding: 0.75rem; text-align: center; }
+        nav a { color: #fff; text-decoration: none; margin: 0 1rem; font-weight: 600; }
+        nav a:hover { color: #F4CE14; }
+        main { max-width: 900px; margin: 2rem auto; padding: 1.5rem; background: #fff; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        footer { text-align: center; padding: 1.5rem; color: #777; font-size: 0.9rem; }
+        .btn { display: inline-block; background-color: #F4CE14; color: #333; padding: 0.6rem 1.2rem; text-decoration: none; font-weight: bold; border-radius: 5px; border: none; cursor: pointer; }
+        .menu-item { border-bottom: 1px solid #eee; padding: 1rem 0; display: flex; justify-content: space-between; align-items: center; }
+        .menu-item a { color: #495E57; font-weight: bold; text-decoration: none; font-size: 1.1rem; }
+    </style>
+
+</head>
+<body>
+    
+    <header>
+        <h1>Little Lemon</h1>
+        <p>Authentic Mediterranean Cuisine</p>
+    </header>
+    <nav>
+        <a href="{% url 'home' %}">Home</a>
+        <a href="{% url 'about' %}">About</a>
+        <a href="{% url 'menu' %}">Menu</a>
+        <a href="{% url 'book' %}">Book a Table</a>
+        <a href="{% url 'reservations' %}">Reservations</a>
+    </nav>
+
+    <main>
+        <h2>About Us</h2>
+        <p>Little Lemon was founded by two Italian brothers, Mario and Adrian, who moved to the United States to pursue their shared dream of owning a restaurant.</p>
+        <p>To craft the menu, Mario relies on family recipes and his experience as a chef in Italy, while Adrian leads marketing and oversees our curated Mediterranean wine and dining experience.</p>
+    </main>
+    
+    <footer>
+        <p>&copy; Little Lemon Restaurant</p>
+    </footer>
+
+</body>
+</html>
